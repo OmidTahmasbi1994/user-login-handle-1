@@ -1,38 +1,67 @@
-.App {
-  text-align: center;
-}
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+.container 
+{
+  width: 100%;
   min-height: 100vh;
+  background-color: whitesmoke;
   display: flex;
   flex-direction: column;
+  justify-content: flex-start;
   align-items: center;
+}
+.headerContainer
+{
+  width: 98%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.menuContainer
+{
+  display:flex;
+  flex-direction: row;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  align-items: center;
 }
-
-.App-link {
-  color: #61dafb;
+.logo
+{
+  text-decoration: none;
 }
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.menuContainer :Link
+{
+  text-decoration: none;
+  margin-left: 7px;
+  color: black;
+  font-weight: 500;
+}
+.loginLink
+{
+  padding-bottom: 4px;
+  padding-left: 2px;
+  padding-right: 2px;
+  border: 1px solid black;
+  border-radius: 7px;
+  text-align: center;
+}
+.loginForm
+{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.userContainer
+{
+  width: 98%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.loginFormContainar
+{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
